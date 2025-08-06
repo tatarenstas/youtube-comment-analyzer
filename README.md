@@ -2,7 +2,7 @@
 
 The YouTube Comment Analyzer is a powerful tool designed to extract, analyze, and summarize comments from any YouTube video. It leverages advanced natural language processing (NLP) techniques to provide deep insights into audience sentiment, identify key discussion topics, detect toxic language, and generate concise, AI-powered summaries of the comment section. Understand what your audience thinks and talks about with ease!
 
-## 🚀 Key Features
+## Key Features
 
 *   **Comment Scraping**: Efficiently scrape comments, replies, and associated metadata from any public YouTube video using its ID.
 *   **Sentiment Analysis**: Determine the overall sentiment (positive, negative, neutral) of comments to gauge audience reception.
@@ -12,7 +12,7 @@ The YouTube Comment Analyzer is a powerful tool designed to extract, analyze, an
 *   **Data Visualization**: Create insightful charts and graphs (e.g., sentiment distribution, topic word clouds) to visualize analysis results.
 *   **Data Export**: Export processed comments and analysis results into structured formats (e.g., CSV) for further exploration.
 
-## 🔧 Tech Stack
+## Tech Stack
 
 | Category            | Technology / Library          | Purpose                                               |
 | :------------------ | :---------------------------- | :---------------------------------------------------- |
@@ -25,7 +25,7 @@ The YouTube Comment Analyzer is a powerful tool designed to extract, analyze, an
 | **Environment Mgmt**| `venv` (Python's built-in)    | Isolating project dependencies and ensuring reproducibility |
 | **Configuration**   | `python-dotenv`               | Loading environment variables from `.env` files       |
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```
 youtube-comment-analyzer/
@@ -56,7 +56,7 @@ youtube-comment-analyzer/
     └── ... (other generated charts)
 ```
 
-## ⚙️ Setup
+## Setup
 
 Follow these steps to get your YouTube Comment Analyzer up and running:
 
@@ -91,7 +91,7 @@ Follow these steps to get your YouTube Comment Analyzer up and running:
         ```
         **Important:** Replace `"YOUR_API_KEY_HERE"` with your actual API key.
 
-## ▶️ Usage
+## Usage
 
 Once the setup is complete, you can run the analyzer by executing the `main.py` script and providing the YouTube video ID as an argument.
 
@@ -103,7 +103,7 @@ Replace `YOUR_YOUTUBE_VIDEO_ID` with the actual ID of the video you wish to anal
 
 The script will scrape comments, perform analysis, generate visualizations, and save results in the `data/` and `visualizations/` directories.
 
-## 📊 Example Results
+## Example Results
 
 Here's an example of an AI-generated summary for a video's comment section:
 
