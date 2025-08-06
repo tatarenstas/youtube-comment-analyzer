@@ -1,0 +1,16 @@
+google-api-python-client
+python-dotenv
+pandas
+numpy
+spacy
+transformers
+torch
+sentencepiece
+bertopic
+hdbscan
+scikit-learn
+matplotlib
+seaborn
+wordcloud
+openai
+requests
